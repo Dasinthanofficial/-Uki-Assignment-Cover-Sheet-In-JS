@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Show Trackr</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   
+   <style>
+      .tvshow span {
+         padding: 4px;
+         background: #adabab;
+         margin: 2px;
+      }
+
+      div .card {
+         width: 200px;
+         height: 00px;
+      }
+
+      img {
+         width: 300px;
+         height: 500px;
+      }
+   </style>
+</head>
+
+<body>
+   <!-- Nav bar -->
+   <nav class="shadow-xl/20 ">
+      <div class="mainNav flex justify-between">
+         <div class="navOne flex items-baseline">
+            <span class="text-xl bg-yellow-500 p-3">Show<b>Trackr</b></span>
+            <a href="./index.html" class="p-3">Home</a>
+            <a href="./add.html" class="p-3">Add</a>
+         </div>
+         <div class="navTwo flex ">
+            <a href="./login.html" class="p-3">Login</a>
+            <a href="./signup.html" class="p-3">Sign up</a>
+         </div>
+      </div>
+   </nav>
+
+
+   <!-- filter option -->
+ <section id="show" style="background-color: #F0F5F5;">
+   <section>
+      <div> <b
+            class="flex justify-between px-[400px] text-2xl px-6 py-7"><span>0-9</span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>V</span><span>W</span><span>X</span><span>Y</span><span>Z</span></b>
+      </div>
+   </section>
+   <section>
+      <div class="tvshow flex  px-80 flex-wrap">
+         <span>Action</span> <span>Adventure</span> <span>Animation</span> <span>Children</span> <span>Comedy
+         </span><span>Crime </span><span>Documentary</span> <span>Drama </span><span>Family </span><span>Fantasy</span>
+         <span>Food</span> <span>Home and Garden</span> <span>Horror</span> <span>Mini-Series</span>
+         <span>Mystery</span> <span>News </span><span>Reality</span><span> Romance</span> <span>Sci-Fi
+         </span><span>Sport</span> <span>Suspense</span> <span>Talk Show</span> <span>Thriller</span>
+         <span>Travel</span>
+
+      </div>
+   </section>
+
+
+   <!-- TV shows -->
+   <section  style="background-color: #E1E6EB;" class="py-5 my-3">
+      <div class="mx-54 " style="background-color: #FFFFFF;">
+      <div class="flex justify-between  p-3 shadow-lg ">
+         <h3 class="text-lg font-medium">TOP 12 SHOWS</h3>
+
+         <input class="text-lg font-medium px-1" type="text" placeholder="Search">
+      </div>
+      <!-- card -->
+      <div class="grid grid-cols-4 gap-2 p-3 shadow-xl/20">
+         <div><img class="rounded-xl" src="./assets/game thrones.jpg" alt="" onclick="show1()">
+            <div class="text-center">
+               <h1 class="font-medium">Game of thrones</h1>
+               <p>Episodes:84</p>
+            </div>
+         </div>
+         <div class="text-center"><img class="rounded-xl" src="./assets/breakingBad.png" alt="" onclick="show2()">
+            <div class="text-center">
+               <h1 class="font-medium">breaking Bad</h1>
+               <p>Episodes:79</p>
+            </div>
+         </div>
+
+         <div class="text-center"><img class="rounded-xl" src="./assets/Dexter.jpg" alt="" onclick="show3()">
+            <div>
+               <h1 class="font-medium">Dexter</h1>
+               <p>Episodes:125</p>
+            </div>
+         </div>
+         <div class="text-center"><img class="rounded-xl" src="./assets/how imetyourmother.jpg" alt="" onclick="show4()">
+            <div>
+               <h1 class="font-medium">How i met your mother</h1>
+               <p>Episodes:219</p>
+            </div>
+         </div>
+         <div class="text-center"><img class="rounded-xl" src="./assets/harrypotter.jpg" alt="" onclick="show5()">
+            <div>
+               <h1 class="font-medium">Harry Potter</h1>
+               <p>Episodes:19</p>
+            </div>
+         </div>
+
+
+
+</div>
+</section>
+
+   </section>
+<script src="./show.js"></script>
+</body>
+
+</html>

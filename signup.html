@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Trackr</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <nav class="shadow-xl/20 ">
+        <div class="mainNav flex justify-between">
+            <div class="navOne flex items-baseline">
+                <span class="text-xl bg-yellow-500 p-3">Show<b>Trackr</b></span>
+                <a href="./index.html" class="p-3">Home</a>
+                <a href="./add.html" class="p-3">Add</a>
+            </div>
+            <div class="navTwo flex ">
+                <a href="./login.html" class="p-3">Login</a>
+                <a href="./signup.html" class="p-3">Sign up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- sign up page -->
+    <section class="flex justify-center m-14 ">
+        <div class="flex flex-col p-5 shadow-xl/20 ">
+            <h1 class="text-4xl font-extrabold m-4 text-center">Sign up</h1>
+            <input id="name" type="text" placeholder=" Name" class="border p-3 w-100 h-12 m-4">
+            <p id="error"></p>
+            <input type="email" placeholder="﹫ Email" class="border p-3 w-100 h-12 m-4">
+            <input type="password" placeholder="🗝 Password" class="border  p-3 w-100 h-12 m-4">
+            <p class=" m-4 text-center">By clicking Sign up,you agree to <span class="font-bold">terms & <br> conditions</span>  and <span class="font-bold">privacy
+                policy</span> </p>
+            <a class="border  p-3 w-100 h-12 m-4 bg-blue-500 font-medium text-white text-center" style="background-color: #69A5F5;" onclick="name()">Sign up</a>
+
+            <p class="m-4 text-center">Already have an account?<span class="font-bold"><a href="./login.html"> Log in now</a></span> </p>
+
+        </div>
+    </section>
+
+ <script>
+    function name(){
+let outname=document.getElementById("error");
+ let fname= document.getElementById("name").value;
+   
+     if(fname===" "){
+         
+    outname.innerHTML=`your Email address is required`
+     }
+
+    }
+   
+ </script>
+</body>
+
+</html>
